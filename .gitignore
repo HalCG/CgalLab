@@ -1,0 +1,28 @@
+# 构建产物
+/build/
+/build_mingw/
+/out/
+/cmake-build-*/
+
+# IDE / 本地（含 Cursor 规则等，不入库）
+.vs/
+.idea/
+.vscode/
+.cursor/
+*.user
+*.suo
+CMakeUserPresets.json
+compile_commands.json
+
+# 编译产物（勿用裸 *.obj，会误伤 assets 里的网格）
+*.exe
+*.pdb
+*.ilk
+*.o
+/build*/**/*.obj
+imgui.ini
+
+# 系统
+Thumbs.db
+Desktop.ini
+.DS_Store
